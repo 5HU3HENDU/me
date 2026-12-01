@@ -73,27 +73,30 @@
 </ul>
 <hr>
 <p>
-Explore, Experiment, Experience... Expire.
+Explore, Experiment, Experience, Express... Expire!
 <br><br>
 Hi, this is Shubhendu Singh.<br><br>
 Love programming, analytics, design, psychology & other things I can't remember right now :P
 </p>
   <hr>
   <p>
-    <a href="https://medium.com/@5HU3HENDU">Medium</a>
-    <a href="https://x.com/5HU3HENDU">Twitter</a>
-    <a href="https://www.linkedin.com/in/5hu3hendu">LinkedIn</a>
+    <a href="https://medium.com/@5HU3HENDU">Medium</a><br>
+    <a href="https://x.com/5HU3HENDU">Twitter</a><br>
+    <a href="https://www.linkedin.com/in/5hu3hendu">LinkedIn</a><br>
     <a href="https://www.instagram.com/5HU3HENDU/">Instagram</a>
   </p>
 
 <style>
 #swap {
   display: inline-block;
-  transition: opacity 0.6s ease, transform 0.6s ease;
 }
-#swap.out {
+#swap span {
+  display: inline-block;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+#swap span.out {
   opacity: 0;
-  transform: translateY(-0.4em);
+  transform: translateY(-0.35em);
 }
 </style>
 <script>
@@ -101,13 +104,37 @@ window.addEventListener('DOMContentLoaded', function () {
   var names = ["5HU3HENDU", "SHUBHENDU"];
   var i = 0;
   var el = document.getElementById("swap");
+  var stagger = 70; // ms between letters
+  var fade = 300;   // ms per-letter out/in, matches CSS
+
+  function render(word) {
+    el.innerHTML = "";
+    for (var k = 0; k < word.length; k++) {
+      var s = document.createElement("span");
+      s.textContent = word[k];
+      el.appendChild(s);
+    }
+  }
+
+  function swapTo(word) {
+    var letters = el.children;
+    for (var k = 0; k < letters.length; k++) {
+      (function (idx) {
+        setTimeout(function () {
+          letters[idx].classList.add("out");
+          setTimeout(function () {
+            letters[idx].textContent = word[idx];
+            letters[idx].classList.remove("out");
+          }, fade);
+        }, idx * stagger);
+      })(k);
+    }
+  }
+
+  render(names[0]);
   setInterval(function () {
-    el.classList.add("out");
-    setTimeout(function () {
-      i = (i + 1) % names.length;
-      el.textContent = names[i];
-      el.classList.remove("out");
-    }, 600);
+    i = (i + 1) % names.length;
+    swapTo(names[i]);
   }, 2600);
 });
 </script>
