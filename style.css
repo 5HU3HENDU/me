@@ -1,12 +1,13 @@
 ﻿#nav {
 	margin:0;
 	padding:0;
+	white-space:nowrap;
 }
 #nav li {
 	display:inline;
 	padding:0;
 	margin:0;
-	font-size : 1.5em;
+	font-size : clamp(0.8rem, 5.2vw, 1.5rem);
 	text-decoration: none;
 }
 
