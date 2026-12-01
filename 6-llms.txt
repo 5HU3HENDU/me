@@ -1,0 +1,17 @@
+# Shubhendu Singh (5HU3HENDU)
+
+> Personal website of Shubhendu Singh, an analytics and risk professional who writes on Medium and runs 14 "School of ___" WhatsApp communities.
+
+## Pages
+
+- [Home](https://shubhendusingh.com/): About Shubhendu, with links to his Medium, Twitter/X, LinkedIn and Instagram.
+- [Favourites](https://shubhendusingh.com/favourites.html): His favourite movies, books, shows and links.
+- [Communities](https://shubhendusingh.com/communities.html): The 14 WhatsApp communities he runs (School of Analytics, School of Credit Risk, School of Marketing and more), with join links.
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/5hu3hendu)
+- [Twitter/X](https://x.com/5HU3HENDU)
+- [Instagram](https://www.instagram.com/5HU3HENDU/)
+- [Medium](https://medium.com/@5HU3HENDU)
+- [GitHub](https://github.com/5HU3HENDU)
