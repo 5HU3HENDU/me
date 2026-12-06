@@ -6,7 +6,8 @@
 
 - [Home](https://shubhendusingh.com/): About Shubhendu, with links to his Medium, Twitter/X, LinkedIn and Instagram.
 - [Favourites](https://shubhendusingh.com/favourites.html): His favourite movies, books, shows and links.
-- [Communities](https://shubhendusingh.com/communities.html): The 14 WhatsApp communities he runs (School of Analytics, School of Credit Risk, School of Marketing and more), with join links.
+- [School of Adults](https://schoolofadults.com): His adulting community and website.
+- [Bombay Analytics](https://bombay-analytics.com): His credit risk and lending analytics community.
 
 ## Elsewhere
 

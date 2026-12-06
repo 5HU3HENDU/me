@@ -7,7 +7,7 @@
 	display:inline;
 	padding:0;
 	margin:0;
-	font-size : clamp(0.8rem, 5.2vw, 1.5rem);
+	font-size : clamp(0.55rem, 3vw, 1.5rem);
 	text-decoration: none;
 }
 
